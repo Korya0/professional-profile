@@ -1,0 +1,9 @@
+---
+// Certificate links live in Certificates/LINKS.txt at the repo root.
+const certificates: { name: string; url: string }[] = [];
+---
+
+<section id="certificates" class="py-16">
+  <h2 class="text-2xl font-bold">Certificates</h2>
+  {certificates.length === 0 && <p class="text-muted mt-4">Certificates coming soon.</p>}
+</section>
