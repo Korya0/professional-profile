@@ -1,0 +1,7 @@
+# Local chat log (not part of the profile)
+chat.md
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
