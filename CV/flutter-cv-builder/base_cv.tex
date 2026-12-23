@@ -1,0 +1,80 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[left=0.5in,right=0.5in,top=0.4in,bottom=0.4in]{geometry}
+\usepackage{fontspec,enumitem,titlesec,xcolor}
+\usepackage[hidelinks]{hyperref}
+\setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\makeatletter\renewcommand\normalsize{\@setfontsize\normalsize{10.5pt}{12.5pt}}\makeatother\normalsize
+\definecolor{linkblue}{HTML}{0563C1}
+\newfontfamily\fas[Path=FAPATH/]{Font Awesome 6 Free-Solid-900.otf}
+\newfontfamily\fab[Path=FAPATH/]{Font Awesome 6 Brands-Regular-400.otf}
+\newcommand{\ic}[2]{\special{pdf:literal direct /Span<</ActualText()>>BDC}{#1\small\symbol{"#2}}\special{pdf:literal direct EMC}\,}
+\pagestyle{empty}\setlength{\parindent}{0pt}\emergencystretch=2em\linespread{1.06}\AtBeginDocument{\raggedright}
+\titleformat{\section}{\vspace{2pt}\Large\bfseries}{}{0em}{}[\vspace{-2pt}{\color{black!55}\titlerule[0.4pt]}]
+\titlespacing*{\section}{0pt}{6pt}{5pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1.5pt,topsep=1pt,parsep=0pt}
+\newcommand{\lk}[2]{\href{#1}{\textcolor{linkblue}{\underline{#2}}}}
+\begin{document}
+\begin{center}
+{\Huge\bfseries Mahmoud Mohamed}\par\vspace{4pt}
+{\Large\bfseries Flutter Developer}\par\vspace{5pt}
+\ic{\fas}{F3C5}Tanta, Egypt (Open to Relocation)\quad
+\ic{\fas}{F095}+20 106 517 1195\quad
+\ic{\fas}{F0E0}mahmoud.korya1@gmail.com\quad
+\\[2pt]
+\ic{\fab}{F08C}\lk{https://www.linkedin.com/in/mahmoudk25}{linkedin.com/in/mahmoudk25}\quad
+\ic{\fab}{F09B}\lk{https://github.com/Korya0}{github.com/Korya0}\quad
+\ic{\fas}{F0AC}\lk{https://korya0.github.io/portfolio}{Portfolio}
+\end{center}
+
+\section{Summary}
+\textbf{Flutter Developer} with \textbf{2 apps published on Google Play} and \textbf{3 freelance projects}. Skilled in \textbf{real-time features}, \textbf{offline-first sync} and \textbf{performance optimization}.
+
+\section{Technical Skills}
+\textbf{Flutter:} Dart, Responsive UI, Animations, Localization (RTL)\par
+\textbf{Architecture \& State:} Clean Architecture, MVVM, SOLID, OOP, Design Patterns, Dependency Injection, Bloc/Cubit, Provider, Riverpod\par
+\textbf{APIs \& Data:} REST, GraphQL, Dio, Retrofit, Hive, SQLite, Drift\par
+\textbf{Firebase \& Cloud:} Auth, Firestore, Realtime Database, Cloud Functions, Crashlytics, Analytics, Remote Config, Supabase\par
+\textbf{Features:} Offline-first Sync, Push Notifications, Deep Linking, Payment Gateways, Background Services, AI APIs\par
+\textbf{Testing \& Tools:} Unit, Widget \& Integration Testing, Performance Optimization, Git, GitHub Actions, Fastlane, Shorebird, Google Play Publishing, Postman
+
+\section{Projects}
+\textbf{Sana} (Flutter, Cubit, Hive, Shorebird) \textbar{} \mbox{\ic{\fab}{F3AB}\lk{https://play.google.com/store/apps/details?id=com.sana.muslim.app}{Google Play}} \hfill \textbf{2026}
+\begin{itemize}
+\item Islamic app: \textbf{Quran}, recitation, Azkar, Qibla, Zakat and library, with \textbf{offline support} and \textbf{local notifications}.
+\end{itemize}
+\vspace{5pt}
+\textbf{Smart Nursery} (Flutter, Cubit, Supabase, FCM) \textbar{} \mbox{\ic{\fab}{F3AB}\lk{https://play.google.com/store/apps/details?id=com.hadanazakia.app}{Google Play}} \textbar{} \mbox{\ic{\fab}{F370}\lk{https://apps.apple.com/app/id6769857559}{App Store}} \hfill \textbf{2026}
+\begin{itemize}
+\item Connects nurseries and parents to \textbf{track children's activities}, with \textbf{real-time chat} and \textbf{push notifications}.
+\end{itemize}
+
+\section{Experience}
+\textbf{Freelance Flutter Developer} \hfill \textbf{2025}\par\vspace{2pt}
+\textbf{ICO Stories} (Flutter, Cubit) \textbar{} \mbox{\ic{\fab}{F09B}\lk{https://github.com/Korya0/ico_story_app}{GitHub}}
+\begin{itemize}
+\item Interactive PDF storybook reader with \textbf{3D page-flip animation} and audio playback, delivered in \textbf{2 phases}.
+\end{itemize}
+\vspace{5pt}
+\textbf{Car Plate} (Flutter, Riverpod, Firestore) \textbar{} \mbox{\ic{\fab}{F09B}\lk{https://github.com/Korya0/car_register}{GitHub}}
+\begin{itemize}
+\item Vehicle brochure tracker with \textbf{biometric authentication}.
+\end{itemize}
+
+\section{Courses \& Certifications}
+\begin{itemize}
+\item \textbf{Mobile App Development}, NTI (Digital Egypt Youth): 90 technical hrs, score \textbf{100\%}. \mbox{\ic{\fas}{F0C1}\lk{https://drive.google.com/file/d/1DiA9E64teOhpFkgzaA5GjxVm2P1-udQ-/view}{Certificate}}
+\item \textbf{Complete Flutter \& Dart Development}, Udemy: 54 hrs. \mbox{\ic{\fas}{F0C1}\lk{https://drive.google.com/file/d/128XrfiLZg-TEFB523-yv5lNqNZ7_ybvl/view}{Certificate}}
+\item \textbf{Flutter Advanced: Bloc \& MVVM}, Udemy. \mbox{\ic{\fas}{F0C1}\lk{https://drive.google.com/file/d/1kmW5I7cmKAfKjrQWDynr4l9AKv7tG6Gv/view}{Certificate}}
+\item \textbf{Flutter Payment Integration (Stripe, PayPal)}, Udemy: 8 hrs. \mbox{\ic{\fas}{F0C1}\lk{https://drive.google.com/file/d/1yMyW2NsPp5A5w04hpOP92_00gMDXUIHT/view}{Certificate}}
+\end{itemize}
+
+\section{Education}
+\textbf{B.Sc. in Computer Science} \hfill \textbf{2026}\par
+Higher Institute of Management \& Information Technology, Kafr El-Sheikh
+
+\section{Languages}
+\textbf{Arabic:} Native \quad \textbar{} \quad \textbf{English:} Intermediate
+
+\section{Military Status}
+Exempted
+\end{document}
