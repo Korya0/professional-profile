@@ -1,0 +1,27 @@
+---
+interface Props {
+  name: string;
+  class?: string;
+}
+
+const { name, class: className = 'h-5 w-5' } = Astro.props;
+
+const icons = import.meta.glob('../icons/*.svg', {
+  query: '?raw',
+  import: 'default',
+  eager: true,
+}) as Record<string, string>;
+
+const raw = icons[`../icons/${name}.svg`];
+if (!raw) {
+  throw new Error(`Unknown icon: "${name}"`);
+}
+
+// Color comes from `currentColor`, so set text-* color on the icon or its parent.
+const svg = raw.replace(
+  '<svg ',
+  `<svg class="${className}" aria-hidden="true" focusable="false" `,
+);
+---
+
+<Fragment set:html={svg} />

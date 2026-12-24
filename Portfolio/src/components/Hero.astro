@@ -1,0 +1,292 @@
+---
+import Icon from './Icon.astro';
+import me from '../assets/me-bw.webp';
+import { profile, stats } from '../data/profile';
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const cvUrl = `${base}${profile.cv}`;
+
+const socials = [
+  { label: 'LinkedIn', href: profile.links.linkedin, icon: 'fa-brands fa-linkedin-in' },
+  { label: 'GitHub', href: profile.links.github, icon: 'fa-brands fa-github' },
+  { label: 'Email', href: `mailto:${profile.email}`, icon: 'fa-solid fa-envelope' },
+];
+
+const navItems = [
+  { label: 'Home', href: '#home' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Skills', href: '#skills' },
+  { label: 'Certificates', href: '#certificates' },
+  { label: 'Contact', href: '#contact' },
+];
+---
+
+<header id="home" class="flex flex-col md:min-h-screen">
+  <!-- Top bar: part of the hero section, scrolls away with it. -->
+  <div class="flex items-start justify-between gap-x-3 py-4 sm:gap-x-4 sm:py-5 lg:py-6">
+    <div class="flex min-w-0 items-start gap-2 sm:gap-3">
+      <!-- Mobile menu button: sits right before the logo -->
+      <button
+        id="nav-toggle"
+        type="button"
+        class="text-fg hover:text-accent -ml-1 shrink-0 p-1 transition-colors md:hidden"
+        aria-controls="mobile-nav"
+        aria-expanded="false"
+        aria-label="Open menu"
+      >
+        <Icon name="menu" class="h-4 w-8" />
+      </button>
+
+      <a href="#home" class="flex min-w-0 items-center gap-2 sm:gap-3">
+        <Icon name="logo" class="text-accent hidden h-8 w-8 shrink-0 min-[380px]:block sm:h-9 sm:w-9" />
+        <span class="flex flex-col leading-tight">
+          <span class="text-sm font-semibold sm:text-base">{profile.name}</span>
+          <span class="text-muted text-[11px] sm:text-xs">{profile.title}</span>
+        </span>
+      </a>
+    </div>
+
+    <!-- Desktop nav: top-aligned with the name line -->
+    <nav aria-label="Sections" class="hidden items-center gap-4 text-xs md:flex md:pt-0.5 lg:gap-6 lg:text-sm">
+      {
+        navItems.map((item) => (
+          <a
+            href={item.href}
+            aria-current={item.label === 'Home' ? 'page' : undefined}
+            class={
+              item.label === 'Home'
+                ? 'text-accent border-accent border-b pb-0.5'
+                : 'text-muted hover:text-fg transition-colors'
+            }
+          >
+            {item.label}
+          </a>
+        ))
+      }
+    </nav>
+  </div>
+
+  <!-- Mobile nav: opens under the bar, links stacked vertically -->
+  <nav
+    id="mobile-nav"
+    aria-label="Sections (mobile)"
+    class="hidden flex-col gap-2.5 border-b border-white/10 pb-3 text-sm md:hidden"
+  >
+    {
+      navItems.map((item) => (
+        <a
+          href={item.href}
+          aria-current={item.label === 'Home' ? 'page' : undefined}
+          class={
+            item.label === 'Home'
+              ? 'text-accent border-accent w-fit border-b pb-0.5'
+              : 'text-muted hover:text-fg w-fit transition-colors'
+          }
+        >
+          {item.label}
+        </a>
+      ))
+    }
+  </nav>
+
+  <div class="relative flex flex-1 flex-col justify-start pt-1 pb-6 sm:justify-center sm:py-8 lg:py-10">
+    <!-- Old-portfolio hero art: gradient circle + floating accent dots + masked cutout portrait.
+         Always visible: full old style from md up, softer/smaller behind the data on phones. -->
+    <div aria-hidden="true" class="pointer-events-none absolute inset-0 z-0 overflow-hidden">
+      <!-- Gradient circle: only from lg up so it never overlaps awkwardly on smaller screens -->
+      <div
+        class="absolute top-[25%] right-0 hidden h-[500px] w-[500px] origin-center animate-[beat_2s] rounded-full bg-[linear-gradient(180deg,#25262a_0%,#2d2e32_100%)] md:top-auto md:right-10 md:bottom-[10%] md:block md:h-[340px] md:w-[340px] lg:top-[25%] lg:right-0 lg:bottom-auto lg:h-[500px] lg:w-[500px] xl:right-[2%] xl:h-[650px] xl:w-[650px]"
+      >
+      </div>
+      <img
+        src={me.src}
+        width={me.width}
+        height={me.height}
+        alt=""
+        decoding="async"
+        class="absolute -right-[8%] bottom-0 h-[260px] w-auto max-w-none object-contain opacity-25 [mask-image:linear-gradient(to_bottom,black_40%,transparent_100%)] sm:-right-[4%] sm:h-[330px] sm:opacity-30 md:right-10 md:bottom-[10%] md:h-[340px] md:opacity-100 lg:right-[5.5%] lg:bottom-[3.5%] lg:h-[450px] xl:-bottom-[5%] xl:right-[5%] xl:h-[650px]"
+      />
+    </div>
+
+    <div class="relative z-10 flex flex-col">
+    <p class="text-[10px] font-semibold tracking-wide uppercase sm:text-[11px] md:text-xs">Assalamu Alaikum, I'm</p>
+    <h1 class="mt-3 text-3xl leading-tight font-bold tracking-tight sm:mt-3.5 sm:text-4xl lg:text-5xl">{profile.name}</h1>
+    <div class="mt-3 flex items-center gap-2 sm:mt-3.5 sm:gap-2.5">
+      <span
+        aria-hidden="true"
+        class="border-accent h-0 w-0 shrink-0 border-y-[6px] border-l-[10px] border-y-transparent sm:border-y-[7px] sm:border-l-[12px] lg:border-y-[8px] lg:border-l-[14px]"
+      ></span>
+      <p class="text-fg text-sm font-medium sm:text-base lg:text-lg">
+        <span
+          data-typewriter
+          data-words={JSON.stringify([profile.title])}
+          data-wait="1000"
+          class="border-r-[1.5px] border-white pr-0.5">{profile.title}</span>
+      </p>
+    </div>
+
+    <p class="text-fg mt-8 max-w-lg text-[11px] leading-relaxed sm:mt-10 sm:text-xs">{profile.about}</p>
+
+    <div class="mt-8 flex flex-wrap items-center gap-2.5 sm:mt-10 sm:gap-4">
+      <a
+        href={cvUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Preview CV"
+        class="bg-accent text-surface inline-flex h-7 w-7 animate-[cv-pulse_2s_ease-out_infinite] items-center justify-center gap-1.5 rounded-full px-0 text-[10px] font-bold tracking-wider uppercase transition-colors hover:bg-white sm:h-auto sm:w-auto sm:rounded sm:px-3 sm:py-1.5 lg:px-3.5 lg:py-2 lg:text-[11px]"
+      >
+        <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+        <span class="hidden sm:inline">Preview CV</span>
+      </a>
+
+      <span class="hidden h-px w-10 bg-white/25 sm:block" aria-hidden="true"></span>
+
+      <nav aria-label="Social links" class="flex items-center gap-2 sm:gap-2.5">
+        {
+          socials.map((social) => (
+            <a
+              href={social.href}
+              target={social.href.startsWith('mailto:') ? undefined : '_blank'}
+              rel={social.href.startsWith('mailto:') ? undefined : 'noopener noreferrer'}
+              aria-label={social.label}
+              class="bg-surface text-accent hover:shadow-[0_0_10px_rgba(110,243,165,0.45)] flex h-7 w-7 items-center justify-center rounded-full text-xs transition-shadow sm:h-8 sm:w-8 sm:text-sm"
+            >
+              <i class={social.icon} aria-hidden="true" />
+            </a>
+          ))
+        }
+      </nav>
+    </div>
+
+    <ul class="mt-8 flex flex-wrap gap-x-4 gap-y-2 sm:mt-10 sm:gap-x-6 sm:gap-y-2.5">
+      {
+        stats.map((stat) => (
+          <li>
+            <button
+              type="button"
+              data-stat
+              data-value={stat.value}
+              data-suffix={stat.suffix ?? ''}
+              data-target={stat.target}
+              aria-label={`${stat.value}${stat.suffix ?? ''} ${stat.label}`}
+              class="group flex cursor-pointer items-center gap-1 text-left select-none sm:gap-1.5"
+            >
+              <span
+                data-stat-value
+                class="text-fg group-hover:text-accent text-lg font-normal tabular-nums transition-colors group-hover:[text-shadow:0_0_12px_rgba(110,243,165,0.5)] sm:text-xl"
+              >
+                {stat.value}{stat.suffix ?? ''}
+              </span>
+              <span class="text-muted max-w-[5.5rem] text-[9px] leading-tight tracking-wider uppercase sm:max-w-[6.5rem] sm:text-[10px]">
+                {stat.label}
+              </span>
+            </button>
+          </li>
+        ))
+      }
+    </ul>
+    </div>
+  </div>
+</header>
+
+<script>
+  const toggle = document.getElementById('nav-toggle');
+  const mobileNav = document.getElementById('mobile-nav');
+
+  if (toggle && mobileNav) {
+    const close = () => {
+      mobileNav.classList.add('hidden');
+      mobileNav.classList.remove('flex');
+      toggle.setAttribute('aria-expanded', 'false');
+    };
+
+    toggle.addEventListener('click', () => {
+      const open = mobileNav.classList.toggle('hidden') === false;
+      mobileNav.classList.toggle('flex', open);
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+
+    mobileNav.querySelectorAll('a').forEach((link) => link.addEventListener('click', close));
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') close();
+    });
+    window
+      .matchMedia('(min-width: 768px)')
+      .addEventListener('change', (event) => {
+        if (event.matches) close();
+      });
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-stat]').forEach((stat) => {
+    const valueEl = stat.querySelector<HTMLElement>('[data-stat-value]');
+    const target = Number(stat.dataset.value ?? 0);
+    const suffix = stat.dataset.suffix ?? '';
+    if (!valueEl || Number.isNaN(target)) return;
+
+    let frame = 0;
+
+    const runCountUp = () => {
+      cancelAnimationFrame(frame);
+      const start = performance.now();
+      const duration = 900;
+
+      const tick = (now: number) => {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        valueEl.textContent = String(Math.round(target * eased)) + suffix;
+        if (progress < 1) {
+          frame = requestAnimationFrame(tick);
+        } else {
+          valueEl.textContent = String(target) + suffix;
+        }
+      };
+
+      frame = requestAnimationFrame(tick);
+    };
+
+    stat.addEventListener('mouseenter', runCountUp);
+    stat.addEventListener('focus', runCountUp);
+    stat.addEventListener('click', () => {
+      runCountUp();
+      const selector = stat.dataset.target;
+      if (selector) {
+        document.querySelector(selector)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // Typewriter role, same loop/speeds as the old portfolio's typeWriter.js.
+  document.querySelectorAll<HTMLElement>('[data-typewriter]').forEach((element) => {
+    const words: string[] = JSON.parse(element.dataset.words ?? '[]');
+    if (!words.length) return;
+
+    const wait = Number(element.dataset.wait ?? 1000);
+    let wordIndex = 0;
+    let text = '';
+    let deleting = false;
+
+    const type = () => {
+      const fullText = words[wordIndex % words.length];
+      text = deleting ? fullText.substring(0, text.length - 1) : fullText.substring(0, text.length + 1);
+      element.textContent = text;
+
+      let speed = 100;
+      if (deleting) {
+        speed /= 2;
+      }
+
+      if (!deleting && text === fullText) {
+        speed = wait;
+        deleting = true;
+      } else if (deleting && text === '') {
+        deleting = false;
+        wordIndex++;
+        speed = 500;
+      }
+
+      window.setTimeout(type, speed);
+    };
+
+    type();
+  });
+</script>
