@@ -1,13 +1,13 @@
 Certificate links
 
 NTI - Mobile App Development (Digital Egypt Youth)
-https://github.com/Korya0/professional-profile/blob/main/Certificates/NTI-Mobile-App-Development.pdf
+https://korya0.github.io/portfolio/nti-certificate.pdf
 
 Complete Flutter & Dart Development (Udemy)
-https://drive.google.com/file/d/128XrfiLZg-TEFB523-yv5lNqNZ7_ybvl/view
+https://ude.my/UC-3cb719c8-98e2-494f-baa5-a10dd4802cca
 
 Flutter Advanced: Bloc & MVVM (Udemy)
-https://drive.google.com/file/d/1kmW5I7cmKAfKjrQWDynr4l9AKv7tG6Gv/view
+https://ude.my/UC-dd3bc801-d29a-4692-9cb9-c27cf5788c54
 
 Flutter Payment Integration - Stripe, PayPal (Udemy)
-https://drive.google.com/file/d/1yMyW2NsPp5A5w04hpOP92_00gMDXUIHT/view
+https://ude.my/UC-e759b3ac-97ad-4f8f-bc93-e53c2de1502b

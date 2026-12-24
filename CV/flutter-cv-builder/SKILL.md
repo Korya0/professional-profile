@@ -20,7 +20,7 @@ Kotlin, Swift, native code, WebSockets, Maps/live location, Social Login, Jira, 
 ## CV rules
 - One page. Keep the font, sizes, section order, dividers, link style, icons and spacing of `base_cv.tex`.
 - Section order: Header, Summary, Technical Skills, Projects, Experience, Courses & Certifications, Education, Languages, Military Status.
-- Header order: city, phone (WhatsApp link), email; then Portfolio, LinkedIn, GitHub.
+- Header order: city, phone (WhatsApp link); then email, LinkedIn, GitHub. No portfolio link in the CV.
 - Link icons: own icon for LinkedIn, GitHub, Google Play, App Store; the link icon (F0C1) for anything without one, including certificates.
 - Project links sit next to the tech stack. A project never appears in two sections.
 - Dates: projects and freelance show the year; Education shows graduation year only; courses show no date.
