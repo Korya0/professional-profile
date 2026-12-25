@@ -1,0 +1,173 @@
+#header-div {
+    padding-bottom: 2.5%;
+}
+
+/* Row that holds the Software Engineer chip + the Preview Resume button */
+.tag-wrapper {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#chip {
+    background-color: var(--primary-green);
+    width: 10em;
+    height: 2em;
+    border-radius: 4px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.tag-title {
+    background-color: transparent;
+}
+
+/* ── Resume button next to the Software Engineer chip ── */
+#header-meet-btn {
+    background-color: var(--primary-green);
+    color: var(--bg-dark);
+    border: none;
+    border-radius: 4px;
+    padding: 8px 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    transition: .5s;
+    animation: pulse2 2s infinite;
+}
+
+#header-meet-btn:hover {
+    background-color: white;
+    box-shadow: 0px 0px 10px var(--primary-green);
+    color: var(--bg-dark);
+}
+
+#header-meet-icon {
+    background-color: transparent;
+    color: var(--bg-dark);
+    font-size: 14px;
+}
+
+#header-meet-btn-text {
+    background-color: transparent;
+    color: var(--bg-dark);
+    font-size: 12px;
+}
+
+#tag {
+    color: white;
+}
+
+.txt-type>.txt {
+    color: white;
+    border-right: 0.1rem solid white;
+}
+
+.name {
+    color: white;
+}
+
+#first-name {
+    letter-spacing: 7px;
+    font-weight: 200;
+}
+
+#last-name {
+    line-height: 40px;
+    font-weight: bold;
+}
+
+.flexbox-container {
+    display: flex;
+    align-items: center;
+    height: 70px;
+}
+
+.social-icon-wrapper {
+    margin-left: 1%;
+    padding: 0.75%;
+    font-size: 18px;
+    border-radius: 50%;
+    background-color: var(--bg-dark);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: beat 1s;
+}
+
+.social-icon-wrapper:hover {
+    text-decoration: none;
+    transition: .5s;
+    cursor: pointer;
+    box-shadow: 0px 0px 10px var(--primary-green);
+}
+
+.social-icon {
+    background-color: transparent;
+    color: var(--primary-green);
+}
+
+.value {
+    color: white;
+    font-size: 24px;
+    font-weight: 400;
+    background-color: transparent;
+    transition: .3s;
+}
+
+/* ── Interactive stats (count-up + scroll) ── */
+.stats-data {
+    cursor: pointer;
+    border-radius: 8px;
+    transition: .3s;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.stats-data:hover .value,
+.stats-data:focus-visible .value {
+    color: var(--primary-green);
+    text-shadow: 0 0 12px rgba(110, 243, 165, 0.5);
+}
+
+.stats-data:focus-visible {
+    outline: 2px solid var(--primary-green);
+    outline-offset: 3px;
+}
+
+.stats-label-column {
+    background-color: transparent;
+}
+
+.stats-label {
+    color: var(--text-light);
+    letter-spacing: 1px;
+    background-color: transparent;
+}
+
+.image-bg-div {
+    overflow: hidden;
+}
+
+.profile-picture {
+    right: 5%;
+    bottom: -5%;
+    position: absolute;
+}
+
+.profile-picture,
+.dp {
+    background-color: transparent;
+}
+
+.dp {
+    -webkit-mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+}
+

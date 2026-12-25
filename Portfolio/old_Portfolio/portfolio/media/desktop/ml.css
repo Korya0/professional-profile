@@ -1,0 +1,97 @@
+@media only screen and (min-width:769px) and (max-width:1024px) {
+    .tag-wrapper {
+        padding-top: 10%;
+        padding-left: 10%;
+    }
+
+    .name {
+        padding-top: 1%;
+        padding-left: 10%;
+    }
+
+    #first-name,
+    #last-name {
+        font-size: 42px;
+    }
+
+    .tag {
+        padding-top: 2%;
+        padding-left: 10%;
+        display: flex;
+    }
+
+    #tag {
+        color: white;
+        padding-left: 1%;
+    }
+
+    .triangle-right {
+        margin-top: 3px;
+        width: 0;
+        height: 0;
+        border-top: 8px solid transparent;
+        border-left: 15px solid var(--primary-green);
+        border-bottom: 8px solid transparent;
+    }
+
+    .dash {
+        margin-left: 10%;
+        background-color: rgb(148, 148, 148);
+        height: 1px;
+        width: 100px;
+    }
+
+    .stats-div {
+        position: absolute;
+        padding-left: 7%;
+        bottom: 5%;
+    }
+
+    .stats {
+        display: flex;
+        background-color: transparent;
+    }
+
+    .stats-data {
+        padding-right: 8%;
+    }
+
+    .stats-label-column {
+        padding-left: 10px;
+    }
+
+    .stats-label {
+        width: max-content;
+    }
+
+    .stats-data {
+        padding-top: 5%;
+    }
+
+    .grad-circle {
+        top: 35%;
+        right: 1%;
+        height: 450px;
+        width: 450px;
+        position: absolute;
+    }
+
+    .profile-picture {
+        float: right;
+        position: relative;
+        right: 3.5%;
+    }
+
+    .dp {
+        height: 450px;
+    }
+
+    #stack-illustration {
+        height: 350px;
+    }
+
+    .projects {
+        padding-left: 0%;
+        padding-right: 0%;
+    }
+}

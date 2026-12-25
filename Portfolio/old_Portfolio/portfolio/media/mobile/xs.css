@@ -1,0 +1,161 @@
+@media only screen and (min-width: 320px) and (max-width: 400px) {
+    #app-navbar {
+        padding-left: 2%;
+    }
+
+    #brand {
+        font-size: calc(14px + 1vw);
+    }
+
+    /* ── Hero (first section) — mirrors mhmz.dev xs design ── */
+
+    /* Hide the decorative 650px gradient circle — it covers the name & icons on small screens (same as mhmz.dev) */
+    .grad-circle {
+        display: none;
+    }
+
+    /* Chip + Preview Resume button visible, like the reference site */
+    .tag-wrapper {
+        padding: 4%;
+        padding-top: 5%;
+    }
+
+    .name {
+        padding-left: 4%;
+        padding-bottom: 4%;
+    }
+
+    .tag {
+        padding-top: 1%;
+        padding-left: 4%;
+        display: flex;
+    }
+
+    #tag {
+        color: white;
+        padding-left: 1%;
+    }
+
+    .triangle-right {
+        margin-top: 3px;
+        width: 0;
+        height: 0;
+        border-top: 8px solid transparent;
+        border-left: 15px solid var(--primary-green);
+        border-bottom: 8px solid transparent;
+    }
+
+    .social-icon-wrapper {
+        padding: 3%;
+    }
+
+    /* Stats — vertical list in normal flow, like the reference site */
+    .stats {
+        display: flex;
+        background-color: transparent;
+    }
+
+    .stats-div {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        padding-top: 5%;
+    }
+
+    .stats-data {
+        display: flex;
+        margin-left: 5%;
+        padding-top: 20px;
+    }
+
+    .stats-label-column {
+        width: 150px;
+        padding-left: 3%;
+    }
+
+    /* Photo bottom-right, slightly cut off like the reference site */
+    .profile-picture {
+        float: right;
+        position: relative;
+        right: -30%;
+        bottom: 10%;
+    }
+
+    .dp {
+        height: 400px;
+    }
+
+    .space {
+        padding-top: 0px;
+    }
+
+    /* ── Tech stack ── */
+    .tech-stack {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .section-text {
+        width: 100%;
+    }
+
+    /* Hide the stack illustration image on mobile — saves vertical space */
+    .stack-illustration {
+        display: none;
+    }
+
+    /* ── Experience — full-width cards, no timeline ── */
+    .exp-timeline {
+        padding-left: 0;
+        width: 98%;
+    }
+
+    .exp-timeline::before {
+        display: none;
+    }
+
+    .timeline-dot {
+        display: none;
+    }
+
+    .timeline-item {
+        margin-bottom: 16px;
+    }
+
+    .exp-card {
+        width: 100%;
+        padding: 14px;
+    }
+
+    .exp-card-header {
+        flex-direction: column;
+    }
+
+    .exp-tech-pills {
+        max-width: 100%;
+        justify-content: center;
+    }
+
+    .exp-detail {
+        width: 100%;
+        margin-left: 0;
+        padding-left: 14px;
+    }
+
+    /* ── Testimonials ── */
+    .testimonials-grid {
+        width: 98%;
+        gap: 18px;
+    }
+
+    .testimonial-body {
+        padding: 18px 18px 22px;
+    }
+
+    /* Decorative floating circles add clutter on small screens */
+    #circle-1,
+    #circle-2 {
+        display: none;
+    }
+}

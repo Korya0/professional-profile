@@ -1,0 +1,187 @@
+.projects-div {
+    padding-top: 5%;
+    padding-bottom: 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg);
+}
+
+.projects {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: transparent;
+    justify-content: center;
+}
+
+.project-card {
+    margin: 1em;
+    background-color: var(--bg-dark);
+    height: 330px;
+    width: 350px;
+    border-radius: 8px;
+    border: 1px solid rgba(110, 243, 165, 0.15);
+    border-top: 3px solid var(--primary-green);
+    box-shadow: none;
+    overflow: hidden;
+    transition: border-color 0.3s;
+}
+
+.p-image {
+    position: relative;
+    height: 190px;
+    width: 100%;
+    overflow: hidden;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.p-type {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    /* Solid dark backdrop so the badge text stays readable over any image */
+    background-color: rgba(37, 38, 42, 0.9);
+    border: 1px solid rgba(110, 243, 165, 0.45);
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+    color: var(--primary-green);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    transition: 0.3s;
+}
+
+.p-image-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.p-image-initials {
+    font-size: 48px;
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.85);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    letter-spacing: 4px;
+    user-select: none;
+    z-index: 2;
+    background-color: transparent;
+}
+
+.p-image::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 50%;
+    background: linear-gradient(to bottom, transparent, var(--bg-dark));
+    pointer-events: none;
+}
+
+.p-title {
+    color: white;
+    padding-top: 3%;
+    padding-left: 3%;
+    padding-bottom: 0;
+    margin-bottom: 0;
+    background-color: transparent;
+}
+
+.p-desc {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 12px;
+    padding: 0 3%;
+    margin: 4px 0 8px 0;
+    background-color: transparent;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.p-labels {
+    padding-left: 3%;
+    display: flex;
+    background-color: transparent;
+}
+
+.p-label-icon {
+    background-color: transparent;
+    color: var(--primary-green);
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.p-label-svg {
+    width: 14px;
+    height: 14px;
+    filter: brightness(0) saturate(100%) invert(77%) sepia(28%) saturate(757%) hue-rotate(96deg) brightness(101%) contrast(96%);
+}
+
+.p-label {
+    margin-right: 3%;
+    padding: 4px 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    border-radius: 6px;
+    background-color: rgba(110, 243, 165, 0.08);
+    border: 1px solid rgba(110, 243, 165, 0.3);
+    transition: 0.3s;
+    color: var(--primary-green);
+    text-decoration: none;
+}
+
+.p-label:hover {
+    text-decoration: none;
+    background-color: rgba(110, 243, 165, 0.2);
+    border-color: rgba(110, 243, 165, 0.7);
+    box-shadow: 0 0 10px rgba(110, 243, 165, 0.25);
+    color: var(--primary-green);
+}
+
+.p-label:focus {
+    color: var(--primary-green);
+    text-decoration: none;
+    outline: none;
+}
+
+.p-label:active {
+    color: var(--primary-green);
+}
+
+.p-label-text {
+    margin-left: 0;
+    background-color: transparent;
+    color: var(--primary-green);
+    font-size: 12px;
+    transition: .3s;
+}
+
+.project-card:hover {
+    border-color: var(--primary-green);
+    box-shadow: none;
+}
+
+.see-more {
+    padding-top: 3%;
+    justify-content: center;
+    display: flex;
+    width: 100%;
+    background-color: transparent;
+}
+
+#see-more-btn {
+    color: var(--primary-green);
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    font-weight: 700;
+}
