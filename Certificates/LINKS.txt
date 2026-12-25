@@ -1,7 +1,7 @@
 Certificate links
 
 NTI - Mobile App Development (Digital Egypt Youth)
-https://korya0.github.io/portfolio/nti-certificate.pdf
+https://korya0.github.io/professional-profile/Certificates/NTI-Mobile-App-Development.pdf
 
 Complete Flutter & Dart Development (Udemy)
 https://ude.my/UC-3cb719c8-98e2-494f-baa5-a10dd4802cca

@@ -17,7 +17,7 @@ export const profile = {
   email: 'mahmoud.korya1@gmail.com',
   phone: '+20 106 517 1195',
   links: {
-    portfolio: 'https://korya0.github.io/portfolio',
+    portfolio: 'https://github.com/Korya0/professional-profile',
     linkedin: 'https://www.linkedin.com/in/mahmoudk25',
     github: 'https://github.com/Korya0',
   },

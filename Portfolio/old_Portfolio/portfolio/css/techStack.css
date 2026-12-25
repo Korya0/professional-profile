@@ -1,0 +1,73 @@
+.tech-stack {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-top: 8%;
+    padding-bottom: 8%;
+    padding-left: 8%;
+    background-color: var(--bg-dark);
+}
+
+.tech-stack-detail,
+.stack-illustration,
+.tech-row,
+.label-stack,
+.section-text,
+#stack-illustration {
+    background-color: transparent;
+}
+
+.tech {
+    padding: 5px;
+    margin-bottom: 15px;
+    max-width: max-content;
+    margin-right: 15px;
+    border-radius: 6px;
+    background-color: rgba(110, 243, 165, 0.08);
+    border: 1px solid rgba(110, 243, 165, 0.3);
+}
+
+.tech-icon {
+    background-color: transparent;
+    filter: brightness(0) saturate(100%) invert(77%) sepia(28%) saturate(757%) hue-rotate(96deg) brightness(101%) contrast(96%);
+    width: 24px;
+    height: 24px;
+}
+
+.tech-label {
+    color: var(--primary-green);
+    background-color: transparent;
+    font-size: 14px;
+    padding-right: 15px;
+    padding-left: 10px;
+}
+
+/* Shared styles for section headings across the page */
+.section-title {
+    background-color: transparent;
+    color: var(--primary-green);
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.section-text {
+    background-color: transparent;
+    color: white;
+    width: 400px;
+    line-height: 20px;
+    font-size: 12px;
+}
+
+.stack-illustration {
+    padding-left: 5%;
+}
+
+.label-stack {
+    font-size: 10px;
+    color: var(--text-light);
+}
+
+.tech-row {
+    display: flex;
+    flex-wrap: wrap;
+}
