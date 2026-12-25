@@ -7,7 +7,6 @@ A single, versioned home for my professional documents.
 **Flutter Developer CV (one page)**
 
 [![Open CV](https://img.shields.io/badge/Open_CV-PDF-1f6feb?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://korya0.github.io/professional-profile/CV/Mahmoud_Mohamed_Flutter_CV.pdf)
-[![Download / View in Repo](https://img.shields.io/badge/View_in_Repo-GitHub-24292f?style=for-the-badge&logo=github&logoColor=white)](CV/Mahmoud_Mohamed_Flutter_CV.pdf)
 
 - **Source of truth:** [`CV/flutter-cv-builder/base_cv.tex`](CV/flutter-cv-builder/base_cv.tex) — build with `python build.py base_cv.tex out` from `CV/flutter-cv-builder`.
 - Contact details and all links are kept in [`PROFILE.md`](PROFILE.md).
@@ -17,7 +16,6 @@ A single, versioned home for my professional documents.
 ### Mobile App Development — NTI (Digital Egypt Youth)
 
 [![Open Certificate](https://img.shields.io/badge/Open_Certificate-NTI-0a7f5a?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://korya0.github.io/professional-profile/Certificates/NTI-Mobile-App-Development.pdf)
-[![View in Repo](https://img.shields.io/badge/View_in_Repo-GitHub-24292f?style=for-the-badge&logo=github&logoColor=white)](Certificates/NTI-Mobile-App-Development.pdf)
 
 ### Udemy Certificates
 
